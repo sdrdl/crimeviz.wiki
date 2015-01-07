@@ -1,3 +1,3 @@
 Welcome to the crimeviz wiki!
 
-[[Design]]
+[[Design Notes]]
